@@ -1,0 +1,23 @@
+# Données brutes et données préparées
+data/raw/*
+data/processed/*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modèles générés
+models/*.pkl
+models/*.joblib
+
+# Environnements et secrets
+.env
+
+# Système
+.DS_Store
+Thumbs.db
