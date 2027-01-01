@@ -1,0 +1,6 @@
+groupe,n,taux_oui,roc_auc,pr_auc,f1,precision,rappel,lift_top20
+tout bank-additional,41176,0.113,0.759,0.394,0.423,0.381,0.474,2.761
+appels vus a l'entrainement,22149,0.116,0.792,0.428,0.45,0.39,0.532,2.976
+appels communs non vus,5504,0.117,0.791,0.445,0.453,0.395,0.529,2.928
+sans les appels vus,19027,0.109,0.715,0.349,0.384,0.368,0.402,2.479
+passe -> futur (200906),4962,0.445,0.605,0.515,0.517,0.543,0.493,1.162
